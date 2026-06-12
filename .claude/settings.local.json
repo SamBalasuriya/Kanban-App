@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Move-Item \"c:\\\\Users\\\\sam.balasuriya\\\\Documents\\\\Kanban Board App\\\\src\\\\middleware.ts\" \"c:\\\\Users\\\\sam.balasuriya\\\\Documents\\\\Kanban Board App\\\\src\\\\proxy.ts\")"
+    ]
+  }
+}
